@@ -42,7 +42,7 @@ A firewall (e.g. `iptables` on Linux or PF on BSD) can be used to simulate the c
 Or, you can `LD_PRELOAD` library that wraps the `connect()` and delays the function return based on the `sockaddr` value
 (so that it selectively delay given address or address family).
 
-Example of hostname with A+AAAA DNS records:
+Example of hostnames with A+AAAA DNS records:
   - www.kame.net
   - curl.se
   - speed.cloudflare.com
