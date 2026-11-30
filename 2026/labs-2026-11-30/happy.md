@@ -44,6 +44,7 @@ Or, you can `LD_PRELOAD` library that wraps the `connect()` and delays the funct
 
 Example of hostname with A+AAAA DNS records:
   - www.kame.net
+  - curl.se
   - speed.cloudflare.com
 
 ## Variants
