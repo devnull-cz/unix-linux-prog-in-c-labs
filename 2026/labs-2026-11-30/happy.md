@@ -40,7 +40,9 @@ The Linux lab machines at Mala Strana (`u-plX.ms.mff.cuni.cz`) are configured wi
 
 A firewall (e.g. `iptables` on Linux or PF on BSD) can be used to simulate the connection delays.
 Or, you can `LD_PRELOAD` library that wraps the `connect()` and delays the function return based on the `sockaddr` value
-(so that it selectively delay given address or address family).
+(so that it selectively delay given address or address family). Or use [toxiproxy](https://github.com/Shopify/toxiproxy).
+
+For `strace` use the e.g. the `-tt` option to see the timestamps with millisecond precision.
 
 Example of hostnames with A+AAAA DNS records:
   - www.kame.net
